@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zervehack"
+version = "0.1.0"
+description = "Prediction Market Bias & Arbitrage Detector for ZerveHack 2026"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.32,<2.0",
+    "pandas>=2.2,<3.0",
+    "requests>=2.31,<3.0",
+    "textblob>=0.18,<1.0",
+    "defusedxml>=0.7.1,<1.0",
+    "nltk>=3.8,<4.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*", "data*", "zerve_app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

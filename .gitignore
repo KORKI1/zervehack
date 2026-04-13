@@ -1,0 +1,60 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# v2 project virtual env
+geopolitical/v2-venv/
+
+# Claude API response cache (large, regenerated on demand)
+geopolitical/data_samples/*.parquet
+geopolitical/data_samples/news_training_set.jsonl
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+*.whl
+
+# Test & coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.coveragerc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (runtime-generated)
+data/*.csv
+
+# OMC
+.omc/

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Streamlit Bias Detector",
+      "runtimeExecutable": "/Users/mac/Downloads/zervehack-main/venv/bin/streamlit",
+      "runtimeArgs": ["run", "app/main.py"],
+      "port": 8501
+    }
+  ]
+}

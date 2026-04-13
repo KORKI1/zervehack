@@ -1,0 +1,14 @@
+[server]
+headless = true
+# CORS is kept enabled (default) alongside XSRF protection.
+# Do not set enableCORS = false unless you also disable XSRF.
+
+[theme]
+primaryColor = "#FF4B4B"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#262730"
+textColor = "#FAFAFA"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

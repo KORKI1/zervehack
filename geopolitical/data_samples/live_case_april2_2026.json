@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "discovered_at": "2026-04-12T01:05:56.155659+00:00",
+  "discovery_method": "automated via pipeline (EIA + yfinance + NewsClient + LLMLabeler)",
+  "title": "April 2026 Middle East Oil Spike and US-Iran Ceasefire",
+  "event_window": {
+    "start": "2026-03-31",
+    "peak": "2026-04-02",
+    "resolution": "2026-04-08"
+  },
+  "wti_prices_usd": [
+    {
+      "date": "2026-03-24",
+      "price": 93.18
+    },
+    {
+      "date": "2026-03-25",
+      "price": 91.51
+    },
+    {
+      "date": "2026-03-26",
+      "price": 96.18
+    },
+    {
+      "date": "2026-03-27",
+      "price": 101.26
+    },
+    {
+      "date": "2026-03-30",
+      "price": 104.69
+    },
+    {
+      "date": "2026-03-31",
+      "price": 102.86
+    },
+    {
+      "date": "2026-04-01",
+      "price": 101.9
+    },
+    {
+      "date": "2026-04-02",
+      "price": 113.23,
+      "day_change_usd": 11.33,
+      "day_change_pct": 11.12,
+      "notable": "single-day spike"
+    },
+    {
+      "date": "2026-04-06",
+      "price": 114.01
+    },
+    {
+      "date": "2026-04-07",
+      "price": 114.58
+    }
+  ],
+  "narrative_gpt4o": "The significant surge in WTI crude oil prices on April 2, 2026, appears to have been largely driven by geopolitical tensions related to the Strait of Hormuz, a key chokepoint for global oil transport. Prior incidents had damaged oil and gas supplies in the Middle East, leading to concerns about further disruptions. Although U.S.-Iran peace talks had begun and a ceasefire was in place, uncertainty remained high given the complexities of Middle Eastern geopolitics and the presence of U.S. warships in the region, all factors that likely contributed to market anxieties. Additionally, the anticipation of expiring waivers on Russian and Iranian oil sanctions may have further exacerbated fears of tighter global oil supplies, fueling the price spike.",
+  "source_headlines": [
+    {
+      "title": "Middle East producers prepare for oil export resumption via Hormuz",
+      "source": "Reuters",
+      "date": "2026-04-10"
+    },
+    {
+      "title": "The damage wrought to the Middle East's oil and gas supplies",
+      "source": "Financial Times",
+      "date": "2026-04-11"
+    },
+    {
+      "title": "OPEC+ agrees to hike oil output, warns of slow recovery after attacks",
+      "source": "Al Jazeera",
+      "date": "2026-04-05"
+    },
+    {
+      "title": "OPEC+ Decides to Boost Production in May",
+      "source": "Rigzone",
+      "date": "2026-04-06"
+    },
+    {
+      "title": "First Day of Peace Talks Between U.S. and Iran",
+      "source": "Time Magazine",
+      "date": "2026-04-11"
+    },
+    {
+      "title": "Two U.S. Warships Sail Through Strait of Hormuz",
+      "source": "USNI News",
+      "date": "2026-04-11"
+    },
+    {
+      "title": "Wall Street, global markets surge after US-Iran ceasefire sends oil prices below $100",
+      "source": "Magnify Money",
+      "date": "2026-04-08"
+    },
+    {
+      "title": "Sanctions waivers on Russian and Iranian oil are set to expire",
+      "source": "Atlantic Council",
+      "date": "2026-04-08"
+    }
+  ],
+  "llm_classification_synthetic": {
+    "is_geopolitical": true,
+    "severity": "high",
+    "expected_oil_impact_pct": 10.0,
+    "affected_sectors": [
+      "energy",
+      "financials",
+      "transportation"
+    ],
+    "confidence": 0.85
+  },
+  "why_this_matters_for_demo": "This is a REAL event happening during the hackathon (Apr 1-8 2026). Unlike historical backtest events (e.g. 2020 Soleimani), demo audience can verify causality live. Automated discovery by the pipeline proves end-to-end workflow works without hardcoded event lists. Sectors available for causal chain analysis via yfinance: XLE, XLF, XLK, XLV, XLY, XLP, XLI, XLB, XLU, IYT, ITA, XOP.",
+  "next_steps_for_phase_b": [
+    "Day 3: Use event_study.py to compute CAR for each sector (event date: 2026-04-02)",
+    "Day 4: Detect causal chain lag order (which sector reacted first?)",
+    "Day 11: Feature this case prominently in the Streamlit hero section",
+    "Day 17: Demo video opens with this live event, NOT historical backtest"
+  ]
+}
